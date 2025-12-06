@@ -1,0 +1,104 @@
+year,country,sector,industry,emissions_mtco2
+2019,India,Power,Coal Power,950
+2019,India,Transport,Road Transport,320
+2019,India,Industry,Steel,210
+2019,India,Industry,Cement,180
+2019,India,Agriculture,Livestock,120
+2020,India,Power,Coal Power,900
+2020,India,Transport,Road Transport,280
+2020,India,Industry,Steel,195
+2020,India,Industry,Cement,170
+2020,India,Agriculture,Livestock,118
+2021,India,Power,Coal Power,930
+2021,India,Transport,Road Transport,310
+2021,India,Industry,Steel,205
+2021,India,Industry,Cement,175
+2021,India,Agriculture,Livestock,119
+2019,China,Power,Coal Power,4000
+2019,China,Transport,Road Transport,1500
+2019,China,Industry,Steel,1200
+2019,China,Industry,Cement,900
+2019,China,Agriculture,Livestock,600
+2020,China,Power,Coal Power,3800
+2020,China,Transport,Road Transport,1400
+2020,China,Industry,Steel,1150
+2020,China,Industry,Cement,850
+2020,China,Agriculture,Livestock,590
+2021,China,Power,Coal Power,3900
+2021,China,Transport,Road Transport,1450
+2021,China,Industry,Steel,1180
+2021,China,Industry,Cement,880
+2021,China,Agriculture,Livestock,595
+2019,USA,Power,Coal Power,1500
+2019,USA,Transport,Road Transport,1300
+2019,USA,Industry,Steel,800
+2019,USA,Industry,Cement,600
+2019,USA,Agriculture,Livestock,400
+2020,USA,Power,Coal Power,1400
+2020,USA,Transport,Road Transport,1200
+2020,USA,Industry,Steel,780
+2020,USA,Industry,Cement,590
+2020,USA,Agriculture,Livestock,395
+2021,USA,Power,Coal Power,1450
+2021,USA,Transport,Road Transport,1250
+2021,USA,Industry,Steel,790
+2021,USA,Industry,Cement,595
+2021,USA,Agriculture,Livestock,398
+2019,Germany,Power,Coal Power,300
+2019,Germany,Transport,Road Transport,250
+2019,Germany,Industry,Steel,200
+2019,Germany,Industry,Cement,150
+2019,Germany,Agriculture,Livestock,100
+2020,Germany,Power,Coal Power,280
+2020,Germany,Transport,Road Transport,230
+2020,Germany,Industry,Steel,190
+2020,Germany,Industry,Cement,140
+2020,Germany,Agriculture,Livestock,98
+2021,Germany,Power,Coal Power,290
+2021,Germany,Transport,Road Transport,240
+2021,Germany,Industry,Steel,195
+2021,Germany,Industry,Cement,145
+2021,Germany,Agriculture,Livestock,99
+2019,Brazil,Power,Hydro Power,200
+2019,Brazil,Transport,Road Transport,180
+2019,Brazil,Industry,Steel,150
+2019,Brazil,Industry,Cement,120
+2019,Brazil,Agriculture,Livestock,90
+2020,Brazil,Power,Hydro Power,210
+2020,Brazil,Transport,Road Transport,170
+2020,Brazil,Industry,Steel,145
+2020,Brazil,Industry,Cement,115
+2020,Brazil,Agriculture,Livestock,88
+2021,Brazil,Power,Hydro Power,205
+2021,Brazil,Transport,Road Transport,175
+2021,Brazil,Industry,Steel,148
+2021,Brazil,Industry,Cement,118
+2021,Brazil,Agriculture,Livestock,89
+2019,South Africa,Power,Coal Power,400
+2019,South Africa,Transport,Road Transport,350
+2019,South Africa,Industry,Steel,300
+2019,South Africa,Industry,Cement,250
+2019,South Africa,Agriculture,Livestock,200
+2020,South Africa,Power,Coal Power,380
+2020,South Africa,Transport,Road Transport,330
+2020,South Africa,Industry,Steel,290
+2020,South Africa,Industry,Cement,240
+2020,South Africa,Agriculture,Livestock,198
+2021,South Africa,Power,Coal Power,390
+2021,South Africa,Transport,Road Transport,340
+2021,South Africa,Industry,Steel,295
+2021,South Africa,Industry,Cement,245
+2021,South Africa,Agriculture,Livestock,199
+2019,Australia,Power,Coal Power,250
+2019,Australia,Transport,Road Transport,220
+2019,Australia,Industry,Steel,180
+2019,Australia,Industry,Cement,140
+2019,Australia,Agriculture,Livestock,110
+2020,Australia,Power,Coal Power,240
+2020,Australia,Transport,Road Transport,210
+2020,Australia,Industry,Steel,175
+2020,Australia,Industry,Cement,135
+2020,Australia,Agriculture,Livestock,108
+2021,Australia,Power,Coal Power,245
+2021,Australia,Transport,Road Transport,215
+2021,Australia,Industry,Steel,178
