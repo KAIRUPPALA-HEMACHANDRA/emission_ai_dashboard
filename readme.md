@@ -80,8 +80,10 @@ emissions_dashboard/
 
 
 🔧 Local Setup
+
 1️⃣ Clone the repository
-git clone <your-repo-url>
+git clone <https://github.com/KAIRUPPALA-HEMACHANDRA/emission_ai_dashboard.git>
+
 cd emissions_ai_dashboard
 
 2️⃣ Create a virtual environment (optional but recommended)
@@ -135,7 +137,8 @@ OPENROUTER_API_KEY = your-openrouter-key
 Render will build & launch the app.
 The public URL will look like:
 
-https://<your-app-name>.onrender.com
+https://emission-ai-dashboard.onrender.com/
+
 
 
 👨‍💻 Author
